@@ -10,7 +10,7 @@ java -cp out aisecops.Main
 ```
 The records load automatically from the `data` folder.
 
-<img src="https://imgur.com/5qOQSgb"/>
+
 
 ### 2. AI tools and risk scores
 Log in as the manager and list every AI tool:
