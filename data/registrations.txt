@@ -1,0 +1,8 @@
+# id|trainingId|userId|dateRegistered|status
+1|1|3001|2026-11-01|Attended
+2|1|4001|2026-11-02|Attended
+3|1|4004|2026-11-03|No-show
+4|2|3002|2026-12-01|Registered
+5|2|4003|2026-12-02|Registered
+6|3|4001|2026-12-03|Registered
+7|4|3003|2026-12-04|Cancelled

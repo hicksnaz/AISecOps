@@ -1,0 +1,5 @@
+# id|modelId|threatId|reportedBy|dateReported|severity|status|analystId|description|history
+1|1|1|4001|2026-11-18|High|Investigating|3001|Users got the chatbot to ignore its rules and explain how to reset other students' passwords|Open 2026-11-18;Assigned to Ava Thompson 2026-11-18;Investigating 2026-11-19 (reproduced with two test prompts)
+2|4|12|3002|2026-12-02|Critical|Contained|3002|An outside threat feed had mislabeled records that taught the detector to ignore a port-scanning pattern|Open 2026-12-02;Assigned to Marcus Reed 2026-12-02;Investigating 2026-12-03;Contained 2026-12-05 (removed the bad feed and paused retraining)
+3|3|13|4002|2026-10-10|Medium|Closed|3002|Unusually high volume of detailed fraud-score queries from one account|Open 2026-10-10;Assigned to Marcus Reed 2026-10-11;Investigating 2026-10-11;Contained 2026-10-12 (account suspended);Resolved 2026-10-20 (scores rounded and queries rate-limited);Closed 2026-10-21
+4|1|6|3003|2026-12-08|High|Open|0|The chatbot's ticket tool can close any help desk ticket, not just the user's own|Open 2026-12-08

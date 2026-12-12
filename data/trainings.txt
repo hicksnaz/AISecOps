@@ -1,0 +1,6 @@
+# WORKSHOP|id|title|date|time|location|capacity|status|description|presenter|topic
+# EXERCISE|id|title|date|time|location|capacity|status|description|scenario|threatId
+WORKSHOP|1|Prompt Injection Defense Basics|2026-11-12|14:00|Computer Science Building|20|Completed|How prompt injection works and how to defend against it|Ava Thompson|Prompt injection
+WORKSHOP|2|Securing AI Training Data|2027-01-21|10:00|Online (Teams)|3|Scheduled|Checking where training data comes from and spotting poisoned records|Marcus Reed|Data poisoning
+EXERCISE|3|Tabletop: Chatbot Leaks Student Records|2027-02-04|13:00|Student Center|12|Scheduled|Walk through the first hour of responding to an AI data leak|The help desk chatbot starts showing other students' account details|2
+WORKSHOP|4|Least Privilege for AI Agents|2027-02-18|15:00|Thurgood Marshall Library|25|Scheduled|Limiting what AI tools and agents are allowed to do|Lina Chen|Excessive agency

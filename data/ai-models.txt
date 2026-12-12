@@ -1,0 +1,7 @@
+# LLM|id|name|ownerId|description|version|dataSensitivity|status|deployedDate|provider|publicFacing|toolAccess
+# PREDICTIVE|id|name|ownerId|description|version|dataSensitivity|status|deployedDate|algorithm|trainingData|externalData
+LLM|1|BSU Help Desk Chatbot|4001|Answers Bowie State students' questions about accounts, registration and IT problems|2.1|Internal|Active|2026-08-15|Self-hosted|true|true
+LLM|2|Admissions Essay Assistant|4001|Summarizes application essays for admissions reviewers|1.0|Confidential|Testing||Vendor API|false|false
+PREDICTIVE|3|Tuition Fraud Detector|4002|Flags suspicious tuition payment activity in Bowie State student accounts|3.4|Restricted|Active|2026-03-01|Gradient boosting|Payment records 2021-2026|false
+PREDICTIVE|4|Network Anomaly Detector|4003|Spots unusual traffic on the Bowie State campus network|1.2|Internal|Quarantined|2026-05-20|Isolation forest|Campus traffic logs plus public threat feeds|true
+LLM|5|Library Research Assistant|4004|Helps students search Thurgood Marshall Library databases and cite sources|0.9|Public|Testing||Self-hosted|true|false

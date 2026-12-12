@@ -1,0 +1,3 @@
+# role|id|username|password|name|email|team
+ADMIN|1|admin|admin123|Morgan Lee|admin@bowiestate.edu|
+MANAGER|2|manager|secure123|Jordan Ellis|jellis@bowiestate.edu|AI Security Operations

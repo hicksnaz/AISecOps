@@ -1,0 +1,4 @@
+# id|username|password|name|email|specialties|certifications|yearsExperience|maxCases
+3001|ava|analyst123|Ava Thompson|athompson@bowiestate.edu|Input Manipulation,LLM,Red Teaming|OSCP,Security+|6|4
+3002|marcus|analyst123|Marcus Reed|mreed@bowiestate.edu|Data Integrity,Predictive,Model Theft|CISSP|9|3
+3003|lina|analyst123|Lina Chen|lchen@bowiestate.edu|Data Leakage,Excessive Permissions,LLM|Security+,CySA+|3|2

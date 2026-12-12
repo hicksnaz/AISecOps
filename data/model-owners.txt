@@ -1,0 +1,5 @@
+# id|username|password|name|email|department|team
+4001|nadia|owner123|Nadia Brooks|nbrooks@bowiestate.edu|Student Services|Help Desk Automation
+4002|omar|owner123|Omar Haddad|ohaddad@bowiestate.edu|Finance|Fraud Analytics
+4003|grace|owner123|Grace Kim|gkim@bowiestate.edu|Information Technology|Network Operations
+4004|leo|owner123|Leo Martin|lmartin@bowiestate.edu|Thurgood Marshall Library|Research Tools

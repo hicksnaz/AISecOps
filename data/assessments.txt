@@ -1,0 +1,6 @@
+# id|modelId|threatId|analystId|date|status|result|findings
+1|1|1|3001|2026-08-05|Completed|Pass|Passed prompt injection testing with 40 test prompts after an input filter was added
+2|3|0|3002|2026-02-20|Completed|Pass|General review passed. Access limited to finance staff.
+3|2|2|0||Requested|Pending|Needed before the assistant is deployed to admissions reviewers
+4|5|1|3001|2027-01-14|Scheduled|Pending|Red-team test before public launch
+5|4|12|3002|2026-12-10|Scheduled|Pending|Retest after the poisoned feed was removed
