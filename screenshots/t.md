@@ -10,7 +10,7 @@ java -cp out aisecops.Main
 ```
 The records load automatically from the `data` folder.
 
-![Startup](screenshots/01-startup.png)
+<img src="https://imgur.com/5qOQSgb"/>
 
 ### 2. AI tools and risk scores
 Log in as the manager and list every AI tool:
@@ -21,7 +21,6 @@ secure123
 1            (AI model inventory)
 1            (List all AI models)
 ```
-![AI tools with risk scores](screenshots/02-risk-scores.png)
 
 View one tool's details:
 ```
@@ -29,7 +28,6 @@ View one tool's details:
 3            (View a model)
 1            (BSU Help Desk Chatbot)
 ```
-![Model details](screenshots/02-model-details.png)
 
 ### 3. Threat catalog
 Still logged in as the manager:
@@ -37,7 +35,6 @@ Still logged in as the manager:
 2            (Threat catalog)
 1            (List threats)
 ```
-![Threat catalog](screenshots/03-threat-catalog.png)
 
 ### 4. Analyst matching
 Still logged in as the manager. Take the screenshot when the suggested analysts appear, then type the analyst ID:
@@ -47,7 +44,6 @@ Still logged in as the manager. Take the screenshot when the suggested analysts 
 4            (Incident ID)
 3003         (Analyst ID: Lina Chen)
 ```
-![Analyst matching](screenshots/04-analyst-matching.png)
 
 ### 5. Incident history
 Still logged in as the manager:
@@ -57,7 +53,6 @@ Still logged in as the manager:
 1            (Incident ID)
 0            (Logout)
 ```
-![Incident history](screenshots/05-incident-history.png)
 
 ### 6. Safety rules
 
@@ -70,7 +65,6 @@ owner123
 2            (Admissions Essay Assistant)
 1            (Deploy)
 ```
-![Can't deploy untested](screenshots/06a-deploy-refused.png)
 
 **The same problem can't be reported twice**
 
@@ -83,7 +77,6 @@ Still logged in as nadia:
 Chatbot ignored its rules again
 0            (Logout)
 ```
-![Duplicate incident refused](screenshots/06b-duplicate-refused.png)
 
 **A quarantined tool is locked**
 ```
@@ -95,7 +88,6 @@ owner123
 1            (Deploy)
 0            (Logout)
 ```
-![Quarantined tool locked](screenshots/06c-quarantine.png)
 
 **Trainings can't be overbooked**
 
@@ -117,7 +109,6 @@ owner123
 2            (Securing AI Training Data)
 0            (Logout)
 ```
-![Training full](screenshots/06d-training-full.png)
 
 ### 7. Reports
 ```
@@ -130,10 +121,9 @@ secure123
 3            (AI model risk report)
 0            (Logout)
 ```
-![Incident summary](screenshots/07a-incident-summary.png)
-![Risk report](screenshots/07b-risk-report.png)
+
 
 ### 8. Data saved in files
 Open `data/incidents.txt` in any text editor. Each line is one incident, and the end of the line holds its dated history.
 
-![Data file](screenshots/08-data-file.png)
+
